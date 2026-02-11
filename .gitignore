@@ -1,0 +1,26 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Gradle
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+
+# Kotlin
+*.hprof
+
+# 不纳入版本管理的文档
+PROJECT_STRUCTURE.md
+README.md
+USAGE_GUIDE.md
+

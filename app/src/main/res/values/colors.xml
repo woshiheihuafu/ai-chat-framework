@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 与浅色主题背景一致，状态栏区域若未绘制则显示此色而非黑 -->
+    <color name="window_background">#FFFBFE</color>
+</resources>
